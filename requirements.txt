@@ -1,0 +1,8 @@
+pypdf
+langchain
+langchain.text_splitter
+fastapi
+uvicorn
+sentence-transformers
+faiss-cpu
+numpy

@@ -1,0 +1,27 @@
+[
+  {
+    "source": "company_policy.pdf",
+    "chunk_id": 1,
+    "text": "ABC Technologies - Employee Policy\nWork Hours: Standard work hours are 9:00 AM to 6:00 PM, Monday through Friday.\nLeave Policy: Employees receive 18 paid leave days per calendar year. Medical leave requires supporting\ndocumentation when absence exceeds three consecutive working days.\nRemote Work: Employees may work remotely up to two days per week with manager approval.\nNotice Period: Employees are required to serve a 30-day notice period unless an alternative arrangement is\napproved by Human Re"
+  },
+  {
+    "source": "company_policy.pdf",
+    "chunk_id": 2,
+    "text": "an alternative arrangement is\napproved by Human Resources.\nExpense Reimbursement: Business expenses must be submitted with valid receipts within 30 days of the\nexpense date."
+  },
+  {
+    "source": "fq.pdf",
+    "chunk_id": 1,
+    "text": "ABC Technologies - Frequently Asked Questions\nQ: How can I request remote work?\nQ: How many paid leave days do employees receive?\nQ: How long are conversation logs retained in SmartAssist Pro?\nQ: Which languages does SmartAssist Pro support?\nQ: What is required for expense reimbursement?"
+  },
+  {
+    "source": "product_manual.pdf",
+    "chunk_id": 1,
+    "text": "SmartAssist Pro - Product Manual\nSmartAssist Pro is an AI-powered customer support platform.\nMain Features:\n1. Automated ticket classification.\n2. Suggested responses for support agents.\n3. Knowledge base search using semantic retrieval.\n4. Analytics dashboard for ticket trends.\nSupported Languages: English, Hindi, Telugu, Tamil, and Kannada.\nData Retention: Conversation logs are retained for 90 days by default. Enterprise customers can configure\na custom retention policy.\nAuthentication: The pl"
+  },
+  {
+    "source": "product_manual.pdf",
+    "chunk_id": 2,
+    "text": "\na custom retention policy.\nAuthentication: The platform supports email/password login and single sign-on (SSO).\nSystem Requirements: A modern web browser and stable internet connection are required."
+  }
+]
